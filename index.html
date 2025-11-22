@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Proposal for Arham Luxe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --font-header: 'Oswald', sans-serif;
+            --font-body: 'Poppins', sans-serif;
+            --color-gold: #D4AF37;
+            --color-black: #0A0A0A;
+            --color-dark-gray: #171717;
+        }
+        body { font-family: var(--font-body); background-color: #000; color: #E5E5E5; }
+        h1, h2, h3 { font-family: var(--font-header); text-transform: uppercase; letter-spacing: 1px; }
+        
+        /* Components */
+        .proposal-section { border-bottom: 1px solid #333; padding: 5rem 1.5rem; }
+        .sim-frame { border: 1px solid #333; height: 750px; display: flex; flex-direction: column; background: #000; border-radius: 8px; overflow: hidden; }
+        .product-card { background: #111; border: 1px solid #333; transition: 0.3s; }
+        .product-card:hover { border-color: var(--color-gold); transform: translateY(-5px); }
+        
+        .btn-gold { background: var(--color-gold); color: black; font-weight: 700; text-transform: uppercase; padding: 0.75rem 2rem; border-radius: 2px; }
+        .btn-gold:hover { background: #F6E05E; }
+        
+        /* Pricing */
+        .pricing-card { border: 1px solid #333; background: #111; padding: 2rem; }
+        .pricing-highlight { border: 1px solid var(--color-gold); background: #1A1A1A; position: relative; box-shadow: 0 0 20px rgba(212, 175, 55, 0.1); }
+        .badge { position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: var(--color-gold); color: black; font-size: 0.7rem; font-weight: bold; padding: 2px 10px; }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <section class="proposal-section text-center">
+        <div class="inline-block border border-gold text-gold px-4 py-1 mb-6 text-sm" style="color: var(--color-gold); border-color: var(--color-gold);">Proposal for Arham Luxe</div>
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 text-white">
+            Luxury Deserves a <span style="color: var(--color-gold);">Luxury Platform.</span>
+        </h1>
+        <p class="text-gray-400 max-w-2xl mx-auto text-lg">
+            "DM to Order" is for thrift stores. <br>Your premium watches and perfumes need a flagship digital store.
+        </p>
+    </section>
+
+    <!-- PROBLEM -->
+    <section class="proposal-section bg-neutral-900">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl mb-4 text-white">The Manual Bottleneck</h2>
+                <p class="text-gray-400 mb-6">Your "Affordable Luxury" tagline is powerful. But making customers wait for a DM reply kills the impulse to buy a ₹2,000 watch.</p>
+                <div class="bg-black p-6 border border-gray-800 rounded text-sm">
+                    <div class="mb-2 p-2 bg-gray-800 rounded w-fit">Price for the Skeleton watch?</div>
+                    <div class="mb-2 p-2 bg-gray-700 text-right rounded w-fit ml-auto">₹1,799. COD Available.</div>
+                    <div class="mb-2 p-2 bg-gray-800 rounded w-fit">Order link?</div>
+                    <div class="mb-2 p-2 bg-gray-700 text-right rounded w-fit ml-auto">Send address here...</div>
+                    <div class="text-red-500 text-xs mt-4">*Customer ghosted while typing address*</div>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-3xl mb-4" style="color: var(--color-gold);">The Arham Experience</h2>
+                <p class="text-gray-400 mb-6">A sleek, dark-mode store where customers buy in 3 clicks.</p>
+                <div class="h-64 flex items-center justify-center border border-dashed border-gray-700">
+                    <div class="text-center">
+                        <div class="text-4xl mb-2">⌚</div>
+                        <div class="text-xl font-bold">Sales Automation</div>
+                        <div class="text-sm text-gray-500">Orders flow in while you sleep.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULATION -->
+    <section class="proposal-section">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl text-center mb-8">Live Simulation: ArhamLuxe.in</h2>
+            <div class="sim-frame">
+                <div class="bg-neutral-900 p-2 border-b border-gray-800 flex items-center justify-center text-xs text-gray-500 font-mono">arhamluxe.in</div>
+                <div id="sim-viewport" class="flex-1 overflow-y-auto relative bg-black"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="proposal-section bg-neutral-900">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl text-center mb-12">Investment</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="pricing-card">
+                    <h3 class="text-xl">Starter</h3>
+                    <div class="text-3xl font-bold my-4">₹2,499</div>
+                    <p class="text-sm text-gray-500 mb-6">Catalog Site</p>
+                    <button class="w-full py-3 border border-gray-700 text-white hover:bg-gray-800">Select</button>
+                </div>
+                <div class="pricing-card pricing-highlight">
+                    <div class="badge">BEST VALUE</div>
+                    <h3 class="text-xl text-white">Pro E-commerce</h3>
+                    <div class="text-3xl font-bold my-4" style="color: var(--color-gold);">₹9,999</div>
+                    <p class="text-sm text-gray-400 mb-6">The Full Store (Demo Above)</p>
+                    <ul class="text-sm text-gray-400 space-y-2 mb-8">
+                        <li>• Full Cart & Checkout</li>
+                        <li>• COD / UPI Integration</li>
+                        <li>• Inventory Management</li>
+                        <li>• Custom Domain</li>
+                    </ul>
+                    <button class="btn-gold w-full">Get Started</button>
+                </div>
+                <div class="pricing-card">
+                    <h3 class="text-xl">Scale</h3>
+                    <div class="text-3xl font-bold my-4">₹19,999</div>
+                    <p class="text-sm text-gray-500 mb-6">Store + Ads Setup</p>
+                    <button class="w-full py-3 border border-gray-700 text-white hover:bg-gray-800">Select</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const products = [
+            { id: 1, name: "Phantom Skeleton", price: 1799, img: "https://placehold.co/300x300/111/D4AF37?text=Skeleton" },
+            { id: 2, name: "Vintage Gold Casio", price: 1299, img: "https://placehold.co/300x300/111/D4AF37?text=Vintage" },
+            { id: 3, name: "Classic Azure", price: 999, img: "https://placehold.co/300x300/111/3B82F6?text=Azure" },
+            { id: 4, name: "Dark Knight Edition", price: 1999, img: "https://placehold.co/300x300/111/333?text=Dark+Knight" },
+        ];
+        let cart = [];
+        let view = 'home';
+
+        function render() {
+            const viewport = document.getElementById('sim-viewport');
+            const cartTotal = cart.reduce((a,b)=>a+b.price,0);
+            
+            let nav = `
+                <nav class="sticky top-0 bg-black/90 backdrop-blur border-b border-gray-800 p-4 flex justify-between items-center z-50">
+                    <div class="text-xl font-bold tracking-widest text-white" style="font-family: 'Oswald'">ARHAM LUXE</div>
+                    <div class="flex gap-4 text-sm">
+                        <button onclick="setView('home')" class="hover:text-gold text-gray-300">Collection</button>
+                        <button onclick="setView('cart')" class="hover:text-gold text-gray-300">Cart (${cart.length})</button>
+                    </div>
+                </nav>
+            `;
+
+            let content = '';
+            if(view === 'home') {
+                content = `
+                    <div class="h-64 bg-neutral-900 flex items-center justify-center bg-[url('https://placehold.co/800x300/000/333?text=LUXURY+DEFINED')] bg-cover">
+                        <div class="text-center">
+                            <h2 class="text-4xl text-white mb-2">New Arrivals</h2>
+                            <button class="btn-gold text-xs px-6 py-2" onclick="alert('Scroll down!')">Shop Now</button>
+                        </div>
+                    </div>
+                    <div class="p-6 grid grid-cols-2 gap-4">
+                        ${products.map(p => `
+                            <div class="product-card p-3">
+                                <img src="${p.img}" class="w-full mb-3 border border-gray-800">
+                                <h3 class="text-sm text-gray-300">${p.name}</h3>
+                                <div class="flex justify-between items-center mt-2">
+                                    <span class="text-gold font-bold">₹${p.price}</span>
+                                    <button onclick="addToCart(${p.id})" class="text-xs border border-gray-600 px-2 py-1 text-white hover:bg-white hover:text-black">+</button>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            } else {
+                content = `
+                    <div class="p-8 max-w-md mx-auto">
+                        <h2 class="text-2xl text-white mb-6">Cart Summary</h2>
+                        ${cart.length ? `
+                            <div class="space-y-4 mb-6">
+                                ${cart.map(i => `<div class="flex justify-between text-gray-400 border-b border-gray-800 pb-2"><span>${i.name}</span><span>₹${i.price}</span></div>`).join('')}
+                                <div class="flex justify-between text-gold font-bold text-xl pt-2"><span>Total</span><span>₹${cartTotal}</span></div>
+                            </div>
+                            <button class="btn-gold w-full" onclick="alert('Order Placed! (Simulated)')">Checkout (COD)</button>
+                        ` : `<p class="text-gray-600">Your cart is empty.</p><button class="text-gold mt-4 underline" onclick="setView('home')">Continue Shopping</button>`}
+                    </div>
+                `;
+            }
+
+            viewport.innerHTML = nav + content;
+        }
+
+        function addToCart(id) { cart.push(products.find(p=>p.id===id)); render(); }
+        function setView(v) { view = v; render(); }
+        render();
+    </script>
+</body>
+</html>
+
